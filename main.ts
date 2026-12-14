@@ -12,7 +12,7 @@ const parts = [
   '30 seconds, rest in a dark cupboard 7 days, shaking daily; top up with',
   'alcohol if needed. Patch-test first; inspired-by only, not the original formula.',
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 800) {
   throw new Error('entry exceeds the 800 character cap');
